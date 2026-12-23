@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+abtest-data.json
+abtest-data.json.bak
+*.tmp
+.DS_Store

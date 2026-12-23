@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ab-test-experiment-manager"
+version = "1.0.0"
+description = "Plan, track and analyze A/B tests locally: sample-size planning, frequentist + Bayesian analysis, SRM checks, and shareable reports. No SaaS, no dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Hasnaat Anjum" }]
+keywords = ["ab-testing", "experimentation", "digital-marketing", "statistics", "conversion-rate-optimization"]
+
+[project.scripts]
+abtest = "abtest.cli:main"
+
+[tool.setuptools]
+packages = ["abtest"]
